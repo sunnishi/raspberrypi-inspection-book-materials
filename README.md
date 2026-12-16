@@ -2,9 +2,9 @@
 
 **English readers:** these are the exercise files for *Machine Vision Inspection with Raspberry Pi and Python: OpenCV, Camera Setup, OK/NG Decisions, Evidence Records, and Shop-Floor Operation* by Ryo Nishikido (the English edition of the Japanese book below).
 
-**[Download the materials ZIP (about 53 KB)](https://github.com/sunnishi/raspberrypi-inspection-book-materials/releases/download/v2.0.0/raspberrypi_inspection_code.zip)**
+**[Download the materials ZIP (about 52 KB)](https://github.com/sunnishi/raspberrypi-inspection-book-materials/releases/download/v2.0.1/raspberrypi_inspection_code.zip)**
 
-- Latest materials: v2.0.0 (December 6, 2026), file `raspberrypi_inspection_code.zip`. v2.0.0 adds files for a revised Japanese book; every file used by the English edition (v1.5.0) is included unchanged, so follow the chapter numbers in your book. No GitHub account is needed.
+- Version 2.0.1 (December 16, 2026) adds input checks for classification and PLC requests. The English exercise files remain available. No GitHub account is needed.
 - On the release page, choose `raspberrypi_inspection_code.zip` under "Assets". "Source code (zip)" and "Source code (tar.gz)" do not contain the exercise code.
 - Extract the ZIP to get a `code` folder, open `README_EN.md` inside it, and start with the quick start in the Preface or with Chapter 3.
 - Tested on macOS with Python 3.10, OpenCV 5.0.0, and NumPy 2.2.6 using synthetic images. A real Raspberry Pi, cameras, PLCs, and continuous operation were not verified.
@@ -35,11 +35,12 @@
 
 ## 教材ZIPをダウンロードする
 
-**[教材ZIPをダウンロード（約53 KB）](https://github.com/sunnishi/raspberrypi-inspection-book-materials/releases/download/v2.0.0/raspberrypi_inspection_code.zip)**
+**[教材ZIPをダウンロード（約52 KB）](https://github.com/sunnishi/raspberrypi-inspection-book-materials/releases/download/v2.0.1/raspberrypi_inspection_code.zip)**
 
-- 最新の教材：v2.0.0（2026年12月6日。『ラズパイ画像処理入門』全面改訂版の、画像処理の基礎・PLC・OCR・機械学習などのファイルを追加。v1.5.0までのファイルは中身を変えずにすべて含みます）
+- 最新の教材は v2.0.1（2026年12月16日）です。
+- 第18章では、真っ白な画像など部品を確認できない入力を予測前に「要確認」とします。第16章では、要求番号が範囲外の場合や処理中に変わった場合に処理を止めます。模擬通信で確認しました。実機のPLCやカメラでの検証は行っていません。
 - ファイル名：`raspberrypi_inspection_code.zip`
-- [この版の配布ページ](https://github.com/sunnishi/raspberrypi-inspection-book-materials/releases/tag/v2.0.0)
+- [この版の配布ページ](https://github.com/sunnishi/raspberrypi-inspection-book-materials/releases/tag/v2.0.1)
 
 ダウンロードにGitHubアカウントは不要です。配布ページの「Assets」から取得する場合は、`raspberrypi_inspection_code.zip`を選んでください。自動表示される「Source code (zip)」「Source code (tar.gz)」には、実習用のコードは入っていません。
 
@@ -68,7 +69,7 @@ v2.0.0は、macOSのPython 3.12で、OpenCV 5.1（NumPy 2.5）とOpenCV 4.10（N
 
 ## 正誤表
 
-現時点で、報告された誤りはありません。
+今回の修正点は[配布履歴](https://github.com/sunnishi/raspberrypi-inspection-book-materials/releases)で確認できます。
 
 ## 質問・不具合の報告
 

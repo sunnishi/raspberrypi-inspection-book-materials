@@ -2,12 +2,12 @@
 
 **English readers:** these are the exercise files for *Machine Vision Inspection with Raspberry Pi and Python: OpenCV, Camera Setup, OK/NG Decisions, Evidence Records, and Shop-Floor Operation* by Ryo Nishikido (the English edition of the Japanese book below).
 
-**[Download the materials ZIP (about 52 KB)](https://github.com/sunnishi/raspberrypi-inspection-book-materials/releases/download/v2.0.1/raspberrypi_inspection_code.zip)**
+**[Download the materials ZIP (about 57 KB)](https://github.com/sunnishi/raspberrypi-inspection-book-materials/releases/download/v2.1.0/raspberrypi_inspection_code.zip)**
 
-- Version 2.0.1 (December 16, 2026) adds input checks for classification and PLC requests. The English exercise files remain available. No GitHub account is needed.
+- Version 2.1.0 (December 17, 2026) checks the full OCR label and adds offline exercises. The English exercise files remain available. No GitHub account is needed.
 - On the release page, choose `raspberrypi_inspection_code.zip` under "Assets". "Source code (zip)" and "Source code (tar.gz)" do not contain the exercise code.
 - Extract the ZIP to get a `code` folder, open `README_EN.md` inside it, and start with the quick start in the Preface or with Chapter 3.
-- Tested on macOS with Python 3.10, OpenCV 5.0.0, and NumPy 2.2.6 using synthetic images. A real Raspberry Pi, cameras, PLCs, and continuous operation were not verified.
+- Tested on macOS with Python 3.12, OpenCV 4.14 and 5.1, and NumPy 2.5 using synthetic images. A real Raspberry Pi, cameras, PLCs, and continuous operation were not verified.
 - Report errors or problems on [Issues](https://github.com/sunnishi/raspberrypi-inspection-book-materials/issues). Please include your OS (and Raspberry Pi model), Python version, the command you ran, and the full message. Do not post product images or confidential information.
 - License: MIT (see LICENSE in the ZIP).
 
@@ -35,12 +35,15 @@
 
 ## 教材ZIPをダウンロードする
 
-**[教材ZIPをダウンロード（約52 KB）](https://github.com/sunnishi/raspberrypi-inspection-book-materials/releases/download/v2.0.1/raspberrypi_inspection_code.zip)**
+**[教材ZIPをダウンロード（約57 KB）](https://github.com/sunnishi/raspberrypi-inspection-book-materials/releases/download/v2.1.0/raspberrypi_inspection_code.zip)**
 
-- 最新の教材は v2.0.1（2026年12月16日）です。
+- 最新の教材は v2.1.0（2026年12月17日）です。
+- **第17章の訂正**　旧版では指示が A2412-07 のとき、読取結果 LOTA2412-079 も途中まで一致して OK になりました。新版の ocr_lot.py は LOT を含む行全体を調べ、余分な桁や空欄を REVIEW、形式の合う別番号を NG に分けます。新版を別フォルダーに展開してください。
+- まず code/practice.html を開くと、表面と幅、19画素と20画素、ロット照合の10問をオフラインで試せます。環境を整えたら code フォルダーで仮想環境の Python を使い、boundary_lab.py の16例で確かめます。
+- macOS の Python 3.12、OpenCV 4.14 と 5.1 で合成画像と照合条件を確認しました。実機の性能を保証する試験ではありません。
 - 第18章では、真っ白な画像など部品を確認できない入力を予測前に「要確認」とします。第16章では、要求番号が範囲外の場合や処理中に変わった場合に処理を止めます。模擬通信で確認しました。実機のPLCやカメラでの検証は行っていません。
 - ファイル名：`raspberrypi_inspection_code.zip`
-- [この版の配布ページ](https://github.com/sunnishi/raspberrypi-inspection-book-materials/releases/tag/v2.0.1)
+- [この版の配布ページ](https://github.com/sunnishi/raspberrypi-inspection-book-materials/releases/tag/v2.1.0)
 
 ダウンロードにGitHubアカウントは不要です。配布ページの「Assets」から取得する場合は、`raspberrypi_inspection_code.zip`を選んでください。自動表示される「Source code (zip)」「Source code (tar.gz)」には、実習用のコードは入っていません。
 

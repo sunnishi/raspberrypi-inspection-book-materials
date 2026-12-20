@@ -20,6 +20,14 @@
 - 『製造業のためのラズパイ画像処理入門』全面改訂版（2026年12月）
 - 『ラズパイとPythonでつくる 製造業の画像検査：OpenCV・カメラ接続からOK／NG判定、記録・運用まで』（2026年9月。現在は販売を終了し、内容は上の全面改訂版に統合しました）
 
+### 追加教材　１画素の差で、判定は変わる？
+
+[体験用のZIPをダウンロード（日本語）](https://github.com/sunnishi/raspberrypi-inspection-book-materials/raw/refs/heads/main/first-inspection.zip)
+
+ZIPを展開し、`first-inspection.html` をブラウザーで開きます。Pythonやカメラの準備は不要です。最初は「19画素・90・中央」。面積を20画素に変え、次に位置を左端に移すと、合格・不良・保留を分ける条件がわかります。８通りの表示は教材 v2.1.0 の合成画像を使った実測結果です。
+
+下に進むと、Windows・Mac・ラズパイ別の実行手順と、エラーが出たときの対処を確認できます。Pythonの実習には従来の `raspberrypi_inspection_code.zip` をお使いください。
+
 ## 書籍（Amazon）
 
 この教材の本：
